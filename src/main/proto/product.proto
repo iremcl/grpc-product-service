@@ -13,6 +13,7 @@ message Product {
   double price = 4;
   bool available = 5;
   string category = 6;
+  float rating = 7;
 }
 
 message ProductRequest {

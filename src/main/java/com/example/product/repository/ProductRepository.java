@@ -11,17 +11,17 @@ public class ProductRepository {
     private final HashMap<Integer, Product> products = new HashMap<>();
 
     public ProductRepository() {
-        add(1, "Laptop", "Gaming laptop", 30000.0, true, "Electronics");
-        add(2, "Headphones", "Bluetooth headphones", 1500.0, false, "Electronics");
-        add(3, "Java Book", "Java programming book", 500.0, true, "Books");
-        add(4, "Novel", "Fantasy novel", 300.0, true, "Books");
-        add(5, "Mug", "Coffee mug", 150.0, true, "Home");
-        add(6, "Lamp", "Desk lamp", 750.0, false, "Home");
-        add(7, "Watch", "Wrist watch", 2000.0, true, "Accessories");
+        add(1, "Laptop", "Gaming laptop", 30000.0, true, "Electronics", 4.5f);
+        add(2, "Headphones", "Bluetooth headphones", 1500.0, false, "Electronics", 4.0f);
+        add(3, "Java Book", "Java programming book", 500.0, true, "Books", 4.8f);
+        add(4, "Novel", "Fantasy novel", 300.0, true, "Books", 4.2f);
+        add(5, "Mug", "Coffee mug", 150.0, true, "Home", 3.9f);
+        add(6, "Lamp", "Desk lamp", 750.0, false, "Home", 4.1f);
+        add(7, "Watch", "Wrist watch", 2000.0, true, "Accessories", 4.3f);
     }
 
     private void add(int id, String name, String description, double price,
-                     boolean available, String category) {
+                     boolean available, String category, float rating) {
         products.put(id, Product.newBuilder()
                 .setProductId(id)
                 .setName(name)
@@ -29,6 +29,7 @@ public class ProductRepository {
                 .setPrice(price)
                 .setAvailable(available)
                 .setCategory(category)
+                .setRating(rating)
                 .build());
     }
 

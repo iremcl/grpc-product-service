@@ -96,6 +96,7 @@ public class ProductClient {
                 + " - " + product.getDescription()
                 + " - " + product.getPrice()
                 + " - " + product.getCategory()
-                + " - available: " + product.getAvailable());
+                + " - available: " + product.getAvailable()
+                + " - rating: " + product.getRating());
     }
 }
