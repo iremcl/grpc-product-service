@@ -1,5 +1,9 @@
 # COMP301 – gRPC Product Service (Student Starter)
 
+- Name: İrem Çelik
+- Student number: 20231602034
+- Course / assignment: COMP301 – gRPC Product Service Laboratory
+
 This repository is the starter project for the COMP301 gRPC / Protocol Buffers laboratory.
 
 **Important:** The `product.proto` file is intentionally incomplete. You must design and write the messages and service definitions yourself, following the laboratory handout. Do not replace it with a completed solution from another student.
@@ -64,6 +68,28 @@ mvn exec:java -Dexec.mainClass="com.example.product.client.ProductClient"
 ```
 
 The client should connect to `localhost:9090`. If you change the host or port, update both the code and this README.
+
+## Deadline test
+
+The client calls `GetProduct` with a 2 second deadline. The delay is off by default. To test it, start the server like this (GetProduct waits 3 seconds):
+
+```bash
+mvn exec:java -Dexec.mainClass="com.example.product.server.ProductServer" -Ddelay=true
+```
+
+Then run the client. It prints `DEADLINE_EXCEEDED`.
+
+## Serialization output
+
+```text
+08 96 01
+Decoded productId: 150
+Decoded ID is 150: true
+```
+
+## Incomplete features
+
+None.
 
 ## Required repository contents at submission
 
